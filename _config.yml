@@ -1,11 +1,11 @@
 # Site settings
 title: 半瓶子晃悠
 description: "专业修理电脑"
-url: "https://liuzhy.com"
+url: "https://97software.com"
 author:
   name: "Zhengyu Liu"
   email: "liuzhy@gmail.com"
-  url: "https://liuzhy.com"
+  url: "https://97software.com"
 
 # Build settings
 baseurl: / # Change this to your relative path (ex: /blog/), or leave just a /
